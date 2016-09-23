@@ -1,4 +1,4 @@
 * [Home](home)
 * Getting started
    * Building
-     * [for Linux]()
+     * [for Linux](mobileSSI-on-Linux)
