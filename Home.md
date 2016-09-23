@@ -8,3 +8,6 @@ In this Wiki you can find useful instructions and tutorials for mobileSSI. The W
 * [For Windows]()
 * [For Android on Linux]()
 * [For Android on Windows]()
+
+### Plugins
+* [Overview](plugins)
