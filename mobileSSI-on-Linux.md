@@ -27,7 +27,7 @@ git clone https://github.com/hcmlab/mobileSSI.git
 ### 3. Building
 Creating a directory "ssi-build" in "code\SSI\" where cmake will put its files and the binaries will be located. The 8 in the last command should be adapted to your CPU count.
 
-You can change which plugins are built by adapting the command "cmake ../mobileSSI/". You can use "-DOPENSSI_BUILD_**PLUGINNAME**=ON" to enable building the plugin **PLUGINNAME** or "-DOPENSSI_BUILD_**PLUGINNAME**=OFF" to disable it. If you want to build the optional MQTT plugin use "cmake ../mobileSSI/ -DOPENSSI_BUILD_XMPP=ON".
+You can change which plugins are built by adapting the command "cmake ../mobileSSI/". You can use "-DOPENSSI_BUILD_**PLUGINNAME**=ON" to enable building the plugin **PLUGINNAME** or "-DOPENSSI_BUILD_**PLUGINNAME**=OFF" to disable it. If you want to build the optional MQTT plugin use "cmake ../mobileSSI/ -DOPENSSI_BUILD_MQTT=ON".
 ``` batch
 mkdir ssi-build
 cd ssi-build
