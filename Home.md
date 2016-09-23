@@ -1,5 +1,5 @@
 # Welcome to the mobileSSI wiki!
-In this Wiki you can find useful instructions and tutorials for mobileSSI. The Wiki is a work in progress so it will be extended in the future!
+In this Wiki you can find useful instructions and tutorials for mobileSSI. The Wiki is a work in progress and will be extended in the future!
 
 ## First steps
 
