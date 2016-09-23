@@ -1,5 +1,3 @@
-# mobileSSI on Linux
-
 * Tested with clean installation of Xubuntu 16.04.1 x64 (GCC 5.4)
 * September 23 2016 by Andreas Seiderer
 
