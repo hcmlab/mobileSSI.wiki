@@ -1,7 +1,5 @@
-* Tested with clean installation of Xubuntu 16.04.1 x64 (GCC 5.4)
-
 ## Building mobileSSI
-In this instruction you can find all steps to build mobileSSI for Linux (embedded) systems. An introduction for Android can be found in an additional readme file.
+In this instruction you can find all steps to build mobileSSI for Linux. In this case ** Xubuntu 16.04.1 x64** with GCC 5.4 was used. Other Linux distributions usually have other names for the required packages.
 
 ### 1. Installing required packages
 #### CORE
