@@ -31,11 +31,13 @@ You can change which plugins are built by adapting the command "cmake ../mobileS
 ``` batch
 mkdir ssi-build
 cd ssi-build
-cmake ../mobileSSI/
+
+**cmake ../mobileSSI/**
 
 mkdir ../mobileSSI/bin_cmake/
 mkdir ../mobileSSI/bin_cmake/Linux
-make -j 8 install
+
+**make -j 8 install**
 ```
 
 ### 4. Running XML pipeline
