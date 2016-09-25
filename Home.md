@@ -5,7 +5,7 @@ In this Wiki you can find useful instructions and tutorials for mobileSSI. The W
 
 ### Building mobileSSI
 * [For Linux](mobileSSI-on-Linux)
-* [For Windows]()
+* [For Windows (mingw)]()
 * [For Android on Linux]()
 * [For Android on Windows]()
 
