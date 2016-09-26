@@ -1,5 +1,5 @@
 ## Building mobileSSI
-In this instruction you can find all steps to build mobileSSI for Linux. In this case **Xubuntu 16.04.1 x64** with GCC 5.4 was used. Other Linux distributions usually have other names for the required packages.
+In this instruction you can find all steps to build mobileSSI for Linux. In this case **Xubuntu 16.04.1 x64** with GCC 5.4 and **Manjaro 16.06.1 x64** with GCC 6.2.1 were used. Other Linux distributions usually have other names for the required packages.
 
 ### 1. Installing required packages
 #### CORE
@@ -21,7 +21,7 @@ sudo apt-get install libcairo-dev libsdl2-dev portaudio19-dev libavcodec-dev lib
 
 ##### Manjaro 16.06.1 x64
 ``` batch
-sudo pacman -S cmake
+sudo pacman -S portaudio
 ```
 
 ### 2. Getting source from Github
