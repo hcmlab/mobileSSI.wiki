@@ -42,3 +42,4 @@ Here you can see an overview of all plugins and on which platform they are avail
 | [kissfft](https://sourceforge.net/projects/kissfft/) |  |
 | [rapidJSON](https://github.com/miloyip/rapidjson/) |  |
 | [AlgLib Free](http://www.alglib.net/download.php) |  |
+| [Expression Parser](http://www.speqmath.com/tutorials/expression_parser_cpp/) | |
