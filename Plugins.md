@@ -40,3 +40,4 @@ Here you can see an overview of all plugins and on which platform they are avail
 | [opensmile](http://audeering.com/research/opensmile/) | opensmile |
 | [portaudio](http://www.portaudio.com/) | audio |
 | [serial](https://github.com/wjwwood/serial) | beaconScanner |
+| [ffmpeg](https://ffmpeg.org/) | ffmpeg |
