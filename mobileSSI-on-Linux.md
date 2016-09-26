@@ -21,7 +21,7 @@ sudo apt-get install libcairo-dev libsdl2-dev portaudio19-dev libavcodec-dev lib
 
 ##### Manjaro 16.06.1 x64
 ``` batch
-sudo pacman -S portaudio
+sudo pacman -S portaudio jdk8-openjdk
 ```
 
 ### 2. Getting source from Github
