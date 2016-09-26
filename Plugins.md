@@ -38,3 +38,4 @@ Here you can see an overview of all plugins and on which platform they are avail
 | [mongoose](https://github.com/cesanta/mongoose)  | mqtt, websocket |
 | [gloox](https://camaya.net/gloox/)  | xmpp |
 | [opensmile](http://audeering.com/research/opensmile/) | opensmile |
+| [portaudio](http://www.portaudio.com/) | audio |
