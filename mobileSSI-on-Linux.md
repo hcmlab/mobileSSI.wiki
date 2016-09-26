@@ -2,6 +2,7 @@
 In this instruction you can find all steps to build mobileSSI for Linux. In this case **Xubuntu 16.04.1 x64** with GCC 5.4 and **Manjaro 16.06.1 XFCE x64** with GCC 6.2.1 were used. Other Linux distributions usually have other names for the required packages.
 
 ### 1. Installing required packages
+This section is depending on the Linux distribution and version!
 #### CORE
 ##### Xubuntu 16.04.1 x64
 ``` batch
