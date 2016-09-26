@@ -3,13 +3,25 @@ In this instruction you can find all steps to build mobileSSI for Linux. In this
 
 ### 1. Installing required packages
 #### CORE
+##### Xubuntu 16.04.1 x64
 ``` batch
 sudo apt-get install build-essential git cmake
 ```
 
+##### Manjaro 16.06.1 x64
+``` batch
+sudo pacman -S cmake
+```
+
 #### PLUGINS
+##### Xubuntu 16.04.1 x64
 ``` batch
 sudo apt-get install libcairo-dev libsdl2-dev portaudio19-dev libavcodec-dev libavformat-dev libavdevice-dev libswscale-dev openjdk-8-jdk python3-dev
+```
+
+##### Manjaro 16.06.1 x64
+``` batch
+sudo pacman -S cmake
 ```
 
 ### 2. Getting source from Github
