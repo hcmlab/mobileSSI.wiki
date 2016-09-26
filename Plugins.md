@@ -40,3 +40,4 @@ Here you can see an overview of all plugins and on which platform they are avail
 | [opensmile](http://audeering.com/research/opensmile/) | opensmile |
 | [serial](https://github.com/wjwwood/serial) | beaconScanner |
 | [kissfft](https://sourceforge.net/projects/kissfft/) | several |
+| [rapidJSON](https://github.com/miloyip/rapidjson/) | several |
