@@ -39,5 +39,6 @@ Here you can see an overview of all plugins and on which platform they are avail
 | [gloox](https://camaya.net/gloox/)  | xmpp |
 | [opensmile](http://audeering.com/research/opensmile/) | opensmile |
 | [serial](https://github.com/wjwwood/serial) | beaconScanner |
-| [kissfft](https://sourceforge.net/projects/kissfft/) | several |
-| [rapidJSON](https://github.com/miloyip/rapidjson/) | several |
+| [kissfft](https://sourceforge.net/projects/kissfft/) |  |
+| [rapidJSON](https://github.com/miloyip/rapidjson/) |  |
+| [AlgLib Free](http://www.alglib.net/download.php) |  |
