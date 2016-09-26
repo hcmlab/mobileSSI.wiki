@@ -38,6 +38,5 @@ Here you can see an overview of all plugins and on which platform they are avail
 | [mongoose](https://github.com/cesanta/mongoose)  | mqtt, websocket |
 | [gloox](https://camaya.net/gloox/)  | xmpp |
 | [opensmile](http://audeering.com/research/opensmile/) | opensmile |
-| [portaudio](http://www.portaudio.com/) | audio |
 | [serial](https://github.com/wjwwood/serial) | beaconScanner |
-| [ffmpeg](https://ffmpeg.org/) | ffmpeg |
+| [kissfft](https://sourceforge.net/projects/kissfft/) | several |
