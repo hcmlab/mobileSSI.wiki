@@ -32,9 +32,10 @@ git clone https://github.com/hcmlab/mobileSSI.git
 ```
 
 ### 4. Toolchain
-Create directory for the toolchain file and copy *android.toolchain.cmake* into it.
+Create directory for the toolchain file and copy *android.toolchain.cmake* into it. Note that *3.6.3155560* could change.
 ``` batch
 mkdir android-cross
+cp ~/Android/Sdk/cmake/3.6.3155560/android.toolchain.cmake android-cross
 ```
 
 ### 5. Building
