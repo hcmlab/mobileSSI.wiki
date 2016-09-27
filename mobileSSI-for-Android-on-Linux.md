@@ -4,6 +4,11 @@ In this instruction you can find all steps to build mobileSSI for Android on Lin
 ### 1. Installing required packages
 This section is depending on the Linux distribution and version!
 
+##### Xubuntu 16.04.1 x64
+``` batch
+sudo apt-get install ant
+```
+
 ##### Manjaro 16.06.1 x64
 ``` batch
 sudo pacman -S apache-ant
