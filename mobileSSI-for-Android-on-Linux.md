@@ -10,6 +10,7 @@ sudo pacman -S apache-ant
 ```
 
 ### 2. Getting Android Studio with SDK and NDK
+Android Studio is used to download the Android SDK, NDK and install an Android target. The files are usually installed to "~/Android/Sdk".
 1. Please get the Linux version of Android Studio from the official website: [Link](https://developer.android.com/studio/index.html).
 2. On the first start install the Android SDK for API-Version 21. In the SDK Manager install the NDK and CMake.
 
