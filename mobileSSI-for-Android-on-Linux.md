@@ -34,7 +34,7 @@ mkdir android-cross
 ### 5. Building
 Creating a directory "build" in "code/SSI/" where cmake will put its files and the binaries will be located. The system path for the Android SDK and NDK are set. The 8 in the last command should be adapted to your CPU count.
 
-You can change which plugins are built by adapting the command "cmake ../mobileSSI/". You can use "-DOPENSSI_BUILD_**PLUGINNAME**=ON" to enable building the plugin **PLUGINNAME** or "-DOPENSSI_BUILD_**PLUGINNAME**=OFF" to disable it. If you want to build the optional MQTT plugin use "cmake ../mobileSSI/ -DOPENSSI_BUILD_MQTT=ON".
+You can change which plugins are built by adapting the command "cmake ../mobileSSI/". You can use "-DOPENSSI_BUILD_**PLUGINNAME**=ON" to enable building the plugin **PLUGINNAME** or "-DOPENSSI_BUILD_**PLUGINNAME**=OFF" to disable it.
 ``` batch
 mkdir build
 cd build
