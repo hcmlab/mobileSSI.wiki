@@ -10,7 +10,7 @@ sudo pacman -S apache-ant
 ```
 
 ### 2. Getting Android Studio with SDK and NDK
-1. Please get the Linux-Version of Android Studio from the official Website: [Link](https://developer.android.com/studio/index.html).
+1. Please get the Linux version of Android Studio from the official website: [Link](https://developer.android.com/studio/index.html).
 2. On the first start install the Android SDK for API-Version 21. In the SDK Manager install the NDK and CMake.
 
 ### 3. Getting source from Github
@@ -29,4 +29,26 @@ git clone https://github.com/hcmlab/mobileSSI.git
 Create directory for the toolchain file and copy *android.toolchain.cmake* into it.
 ``` batch
 mkdir android-cross
+```
+
+### 5. Building
+Creating a directory "build" in "code/SSI/" where cmake will put its files and the binaries will be located. The system path for the Android SDK and NDK are set. The 8 in the last command should be adapted to your CPU count.
+
+You can change which plugins are built by adapting the command "cmake ../mobileSSI/". You can use "-DOPENSSI_BUILD_**PLUGINNAME**=ON" to enable building the plugin **PLUGINNAME** or "-DOPENSSI_BUILD_**PLUGINNAME**=OFF" to disable it. If you want to build the optional MQTT plugin use "cmake ../mobileSSI/ -DOPENSSI_BUILD_MQTT=ON".
+``` batch
+mkdir build
+cd build
+
+export ANDROID_HOME=~/Android/Sdk
+export PATH=$ANDROID_HOME/tools:$PATH
+export PATH=$ANDROID_HOME/platform-tools:$PATH
+
+export ANDROID_NDK=~/Android/Sdk/ndk-bundle
+
+export ANDROID_ABI=armeabi-v7a
+export ANDROID_NATIVE_API_LEVEL=android-21
+
+cmake ../mobileSSI/ -DCMAKE_TOOLCHAIN_FILE=../android-cross/android.toolchain.cmake -DANDROID_ABI=armeabi-v7a
+
+make -j 8 install
 ```
