@@ -55,7 +55,7 @@ export ANDROID_NDK=~/Android/Sdk/ndk-bundle
 export ANDROID_ABI=armeabi-v7a
 export ANDROID_NATIVE_API_LEVEL=android-21
 
-cmake ../mobileSSI/ -DCMAKE_TOOLCHAIN_FILE=../android-cross/android.toolchain.cmake -DANDROID_ABI=armeabi-v7a
+cmake ../mobileSSI/ -DCMAKE_TOOLCHAIN_FILE=../android-cross/android.toolchain.cmake -DANDROID_ABI=armeabi-v7a -DANDROID_PLATFORM=android-21
 
 make -j 8 install
 ```
