@@ -54,9 +54,9 @@ make -j 8 install
 ```
 
 ### 4. Set system variable
-Set the variable **LD_LIBRARY_PATH** to the directory containing the shared libraries.
+Set the variable **LD_LIBRARY_PATH** to the directory containing the shared libraries. Replace **USERNAME** with your own one.
 ``` batch
-export LD_LIBRARY_PATH="/home/**USERNAME**/code/SSI/mobileSSI/bin_cmake/Linux/"
+export LD_LIBRARY_PATH="/home/USERNAME/code/SSI/mobileSSI/bin_cmake/Linux/"
 ```
 
 ### 5. Running XML pipeline
