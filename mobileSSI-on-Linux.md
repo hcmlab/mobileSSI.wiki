@@ -53,14 +53,20 @@ mkdir ../mobileSSI/bin_cmake/Linux
 make -j 8 install
 ```
 
-### 4. Running XML pipeline
+### 4. Set system variable
+Set the variable **LD_LIBRARY_PATH** to the directory containing the shared libraries.
+``` batch
+export LD_LIBRARY_PATH="/home/**USERNAME**/code/SSI/mobileSSI/bin_cmake/Linux/"
+```
+
+### 5. Running XML pipeline
 An XML pipeline can be started with xmlpipe.
 ``` batch
 cd ../mobileSSI/bin_cmake/Linux
 ./xmlpipe ../../plugins/websocket/pipes/websocket_empty.pipeline
 ```
 
-### 5. Running XML pipeline with debugger
+### 6. Running XML pipeline with debugger
 ``` batch
 cd ../trunk/bin_cmake/Linux
 gdb xmlpipe ../../plugins/websocket/pipes/websocket_empty.pipeline
