@@ -65,6 +65,7 @@ An XML pipeline can be started with xmlpipe.
 cd ../mobileSSI/bin_cmake/Linux
 ./xmlpipe ../../plugins/websocket/pipes/websocket_empty.pipeline
 ```
+Open http://localhost:8000 in your browser.
 
 ### 6. Running XML pipeline with debugger
 ``` batch
