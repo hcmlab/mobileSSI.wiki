@@ -1,5 +1,7 @@
 ## Building mobileSSI for Android
 In this instruction you can find all steps to build mobileSSI for Android on Linux. In this case **Xubuntu 16.04.1 x64** and **Manjaro 16.06.1 XFCE x64** were used.
+Note that android-cmake is not tested for NDK r11 and newer.
+Update is in progress.
 
 ### 1. Installing required packages
 This section is depending on the Linux distribution and version!
@@ -59,4 +61,14 @@ export ANDROID_NATIVE_API_LEVEL=android-21
 cmake ../mobileSSI/ -DCMAKE_TOOLCHAIN_FILE=../android-cross/android.toolchain.cmake -DANDROID_ABI=armeabi-v7a -DANDROID_PLATFORM=android-21
 
 make -j 8 install
+########################## ndk r13 work around ############################
+# for ndk r13 libs are not copied automatically to the according folder.
+# we have to do so manually
+mkdir /libs/armeabi-v7a/
+cp ../mobileSSI/bin_cmake/Android/* /libs/armeabi-v7a/
+make -f plugins/androidSensors/tools/Makefile
+
+#and rebuild to generate .apk
+
+make -j8 install
 ```
