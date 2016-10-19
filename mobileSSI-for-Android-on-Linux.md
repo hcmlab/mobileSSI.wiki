@@ -65,5 +65,4 @@ cmake ../mobileSSI/ -DCMAKE_TOOLCHAIN_FILE=../android-cross/android.toolchain.cm
 
 make -j 8 install
 
-make -j8 install
 ```
