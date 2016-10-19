@@ -41,6 +41,9 @@ mkdir android-cross
 cp ~/Android/Sdk/cmake/3.6.3155560/android.toolchain.cmake android-cross
 ```
 
+You best use our toolchain file distributed with mobileSSI as it fixes minor issues.
+
+
 ### 5. Building
 Creating a directory "build" in "code/SSI/" where cmake will put its files and the binaries will be located. The system path for the Android SDK and NDK are set. The 8 in the last command should be adapted to your CPU count.
 
@@ -58,17 +61,9 @@ export ANDROID_NDK=~/Android/Sdk/ndk-bundle
 export ANDROID_ABI=armeabi-v7a
 export ANDROID_NATIVE_API_LEVEL=android-21
 
-cmake ../mobileSSI/ -DCMAKE_TOOLCHAIN_FILE=../android-cross/android.toolchain.cmake -DANDROID_ABI=armeabi-v7a -DANDROID_PLATFORM=android-21
+cmake ../mobileSSI/ -DCMAKE_TOOLCHAIN_FILE=../android-cross/android.toolchain.cmake -DANDROID_ABI=armeabi-v7a -DANDROID_PLATFORM=android-21 -DANDROID_TOOLCHAIN=gcc
 
 make -j 8 install
-########################## ndk r13 work around ############################
-# for ndk r13 libs are not copied automatically to the according folder.
-# we have to do so manually
-mkdir /libs/armeabi-v7a/
-cp ../mobileSSI/bin_cmake/Android/* /libs/armeabi-v7a/
-make -f plugins/androidSensors/tools/Makefile
-
-#and rebuild to generate .apk
 
 make -j8 install
 ```
