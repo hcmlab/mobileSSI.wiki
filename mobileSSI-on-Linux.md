@@ -19,7 +19,7 @@ sudo pacman -S cmake
 ``` batch
 sudo apt-get install libcairo-dev libsdl2-dev portaudio19-dev libavcodec-dev libavformat-dev libavdevice-dev libswscale-dev openjdk-8-jdk python3.6-dev
 ```
-for Ubuntu 16.04 python3.6-dev you will probably need to include a PPA;
+For python3.6-dev on Ubuntu 16.04  you will probably need to include a PPA!
 
 ##### Manjaro 16.06.1 x64
 ``` batch
