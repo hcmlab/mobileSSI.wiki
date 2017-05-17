@@ -34,6 +34,8 @@ cd SSI
 git clone https://github.com/hcmlab/mobileSSI.git
 ```
 
+### NOTE: The build process below is deprecated, use Android Studio Project to build: https://github.com/hcmlab/mobileSSI-android-studio
+
 ### 4. Toolchain
 Create directory for the toolchain file and copy *android.toolchain.cmake* into it. Note that *3.6.3155560* could change.
 ``` batch
