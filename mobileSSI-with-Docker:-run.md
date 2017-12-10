@@ -6,6 +6,7 @@
 `sudo docker run -it -p 80:8000 andysei/mobilessi-linux`
 
 ### Own built container image
+You first have to build the image like it is described [here](mobileSSI-with-Docker%3A-build).
 If you built your own image with the Dockerfile you can start it with
 `sudo docker run -it -p 80:8000 hcmlab/mobilessi:latest`
 
