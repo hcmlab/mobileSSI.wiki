@@ -3,7 +3,9 @@
 ### Prebuilt container from Docker hub
 `sudo docker pull andysei/mobilessi-linux`
 
-`sudo docker run -it -p 80:8000 andysei/mobilessi-linux`
+For Raspberry Pi:
+
+`sudo docker run -it -p 80:8000 andysei/mobilessi-linux:pi`
 
 ### Own built container image
 You first have to build the image like it is described [here](mobileSSI-with-Docker%3A-build).
