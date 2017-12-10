@@ -1,5 +1,5 @@
 ## Building mobileSSI with Docker
-We provide Dockerfiles that allow automatic building mobilessi on your target platform. For Raspberry pi the _make_ command is limited to one cpu core due to ram limitations to prevent any swapping.
+We provide Dockerfiles that allow automatic building of mobilessi on your target platform. For Raspberry pi the _make_ command is limited to one cpu core due to ram limitations to prevent any swapping.
 
 ### on Linux
 
