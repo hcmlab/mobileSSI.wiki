@@ -4,7 +4,7 @@ In this Wiki you can find useful instructions and tutorials for mobileSSI. The W
 ## First steps
 
 ### Running mobileSSI
-* [With Docker (Linux and Raspberry Pi](mobileSSI-with-Docker%3A-run)
+* [With Docker (including Raspberry Pi)](mobileSSI-with-Docker%3A-run)
 
 ### Building mobileSSI
 * [With Docker (Linux and Raspberry Pi)](mobileSSI-with-Docker%3A-build)
