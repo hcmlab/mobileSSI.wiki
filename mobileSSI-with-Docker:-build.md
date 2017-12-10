@@ -15,7 +15,8 @@ get the source code of mobileSSI where the Dockerfiles are located in the root d
 
 #### Installing Docker
 `curl -sSL https://get.docker.com | sh`
-`Add "cgroup_enable=memory cgroup_memory=1" in /boot/cmdline.txt and reboot.`
+
+Add "cgroup_enable=memory cgroup_memory=1" in /boot/cmdline.txt and reboot.
 
 #### Build image
 get the source code of mobileSSI where the Dockerfiles are located in the root directory
