@@ -4,6 +4,11 @@
 
 #### For Raspberry Pi (armhf):
 
+`curl -sSL https://get.docker.com | sh`
+
+Add "cgroup_enable=memory cgroup_memory=1" in /boot/cmdline.txt and reboot.
+
+
 `sudo docker run -it -p 80:8000 andysei/mobilessi-linux:pi`
 
 #### For x86_64 Linux:
