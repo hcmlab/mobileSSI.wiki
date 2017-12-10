@@ -1,0 +1,14 @@
+## Running mobileSSI with Docker
+
+### Own built container image
+If you built your own image with the Dockerfile you can start it with
+`sudo docker run -it -p 80:8000 hcmlab/mobilessi:latest`
+In this case port 80 of your host system is redirected to port 8000 of your Docker container so that you can access it from your LAN. Port 8000 is for example used by default for the websocket plugin. Replace _hcmlab/mobilessi:latest_ with the tag you used during the build process of the image.
+
+You can run a test pipeline with the websocket plugin after entering following commands after the startup of the container:
+
+`export LD_LIBRARY_PATH="/root/code/SSI/mobileSSI/bin_cmake/Linux/"`
+`cd /root/code/SSI/mobileSSI/bin_cmake/Linux/`
+
+`./xmlpipe ../../plugins/websocket/pipes/websocket_empty_linux.pipeline`
+
