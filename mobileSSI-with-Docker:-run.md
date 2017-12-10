@@ -3,6 +3,7 @@
 ### Prebuilt container from Docker hub
 
 #### For Raspberry Pi (armhf):
+Install Docker:
 
 `curl -sSL https://get.docker.com | sh`
 
