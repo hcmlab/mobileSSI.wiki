@@ -1,7 +1,6 @@
 ## Running mobileSSI with Docker
 
 ### Prebuilt container from Docker hub
-`sudo docker pull andysei/mobilessi-linux`
 
 For Raspberry Pi:
 
