@@ -8,6 +8,7 @@ In this case port 80 of your host system is redirected to port 8000 of your Dock
 You can run a test pipeline with the websocket plugin after entering following commands after the startup of the container:
 
 `export LD_LIBRARY_PATH="/root/code/SSI/mobileSSI/bin_cmake/Linux/"`
+
 `cd /root/code/SSI/mobileSSI/bin_cmake/Linux/`
 
 `./xmlpipe ../../plugins/websocket/pipes/websocket_empty_linux.pipeline`
