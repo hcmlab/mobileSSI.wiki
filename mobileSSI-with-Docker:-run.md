@@ -1,20 +1,23 @@
-## Running mobileSSI with Docker
-
-### Prebuilt container from Docker hub
-
-#### For Raspberry Pi (armhf):
+## Installing Docker
+### For Raspberry Pi (armhf):
 Install Docker:
 
 `curl -sSL https://get.docker.com | sh`
 
 Add "cgroup_enable=memory cgroup_memory=1" in /boot/cmdline.txt and reboot.
 
+## For other Systems
+Please refer to the Docker documentation for installing Docker.
+
+## Running mobileSSI with Docker
+
+### Prebuilt container from Docker hub
+
+#### For Raspberry Pi (armhf):
 
 `sudo docker run -it -p 80:8000 andysei/mobilessi-linux:pi`
 
 #### For x86_64 Linux:
-
-Please refer to the Docker documentation for installing Docker.
 
 `sudo docker run -it -p 80:8000 andysei/mobilessi-linux:x86_64`
 
