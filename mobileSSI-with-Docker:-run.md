@@ -6,7 +6,7 @@ Install Docker:
 
 Add "cgroup_enable=memory cgroup_memory=1" in /boot/cmdline.txt and reboot.
 
-## For other Systems
+### For other Systems
 Please refer to the Docker documentation for installing Docker.
 
 ## Running mobileSSI with Docker
