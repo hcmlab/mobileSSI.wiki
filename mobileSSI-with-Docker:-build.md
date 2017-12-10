@@ -8,6 +8,7 @@ Please refer to the Docker documentation.
 
 #### Build image
 get the source code of mobileSSI where the Dockerfiles are located in the root directory
+
 `sudo docker build -f Dockerfile -t hcmlab/mobilessi:latest .`
 
 ### on Raspberry with Raspbian
