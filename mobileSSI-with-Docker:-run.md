@@ -2,11 +2,13 @@
 
 ### Prebuilt container from Docker hub
 
-For Raspberry Pi (armhf):
+#### For Raspberry Pi (armhf):
 
 `sudo docker run -it -p 80:8000 andysei/mobilessi-linux:pi`
 
-For x86_64 Linux:
+#### For x86_64 Linux:
+
+Please refer to the Docker documentation for installing Docker.
 
 `sudo docker run -it -p 80:8000 andysei/mobilessi-linux:x86_64`
 
