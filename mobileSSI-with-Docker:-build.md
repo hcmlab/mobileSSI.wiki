@@ -23,7 +23,9 @@ get the source code of mobileSSI where the Dockerfiles are located in the root d
 
 
 * For Raspberry Pi 1 / Zero:
+
 `sudo docker build -f Dockerfile.pi1 -t hcmlab/mobilessi:latest .`
 
 * For Raspberry Pi 2 / 3:
+
 `sudo docker build -f Dockerfile.pi -t hcmlab/mobilessi:latest .`
