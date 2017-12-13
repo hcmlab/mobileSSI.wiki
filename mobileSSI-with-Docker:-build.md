@@ -21,4 +21,9 @@ Add "cgroup_enable=memory cgroup_memory=1" in /boot/cmdline.txt and reboot.
 #### Build image
 get the source code of mobileSSI where the Dockerfiles are located in the root directory
 
+
+* For Raspberry Pi 1 / Zero:
+`sudo docker build -f Dockerfile.pi1 -t hcmlab/mobilessi:latest .`
+
+* For Raspberry Pi 2 / 3:
 `sudo docker build -f Dockerfile.pi -t hcmlab/mobilessi:latest .`
