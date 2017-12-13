@@ -13,7 +13,11 @@ Please refer to the Docker documentation for installing Docker.
 
 ### Prebuilt container from Docker hub
 
-#### For Raspberry Pi (armhf):
+#### For Raspberry Pi 1 / Zero (armv6):
+
+`sudo docker run -it -p 80:8000 andysei/mobilessi-linux:pi1`
+
+#### For Raspberry Pi 2 / 3 (armv7):
 
 `sudo docker run -it -p 80:8000 andysei/mobilessi-linux:pi`
 
