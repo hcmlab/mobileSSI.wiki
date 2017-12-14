@@ -46,7 +46,7 @@ You can change which plugins are built by adapting the command "cmake ../mobileS
 mkdir ssi-build
 cd ssi-build
 
-cmake ../mobileSSI/
+cmake ../mobileSSI/ -DOPENSSI_BUILD_WEBSOCKET=ON
 
 mkdir ../mobileSSI/bin_cmake/
 mkdir ../mobileSSI/bin_cmake/Linux
